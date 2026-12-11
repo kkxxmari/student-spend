@@ -70,6 +70,17 @@ select { appearance: none; padding-right: 2rem; background-image: url("data:imag
 .comparison-summary span { font-size: .9rem; color: var(--muted); }
 .comparison-summary strong { color: var(--green); font-size: clamp(1.05rem, 2.9vw, 1.65rem); overflow-wrap: anywhere; }
 .insight { background: #f2f6f3; }
+.spending-chart { border: 1px solid var(--border); border-radius: .75rem; margin-top: 1rem; padding: 1rem; }
+.spending-chart h3 { font-size: 1rem; margin: 0; }
+.spending-chart-list { list-style: none; margin: .85rem 0 0; padding: 0; display: grid; gap: .85rem; }
+.spending-chart-list h4 { font-size: .95rem; margin: 0 0 .25rem; }
+.spending-bar-row { display: grid; grid-template-columns: minmax(0, 7rem) minmax(0, 1fr) auto; gap: .5rem; align-items: center; margin-top: .2rem; font-size: .875rem; }
+.spending-bar-row span { color: var(--muted); }
+.spending-bar-row strong { text-align: right; font-variant-numeric: tabular-nums; min-width: 6ch; }
+.spending-bar-track { height: .65rem; background: #edf2ee; border-radius: .35rem; }
+.spending-bar { height: 100%; border-radius: inherit; }
+.spending-bar.baseline { background: #6b81a2; }
+.spending-bar.target { background: var(--green); }
 .table-scroll { overflow-x: auto; margin-top: .9rem; }
 table { border-collapse: collapse; width: 100%; text-align: left; }
 th, td { border-bottom: 1px solid var(--border); padding: .75rem .5rem; }

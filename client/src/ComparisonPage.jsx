@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { formatMoney, formatMonth, localDateKey, spendingClient, spendingError } from './spendingClient.js';
+import { SpendingChart } from './SpendingChart.jsx';
 
 function ComparisonTable({ rows, baseline, target }) {
   const totals = rows.reduce((sum, row) => ({
@@ -25,6 +26,7 @@ function ComparisonTable({ rows, baseline, target }) {
         {largestChange.changeCents === 0 ? 'Spending was the same in every category.' :
           <>Biggest change: <strong>{largestChange.group}</strong> ({signedChange(largestChange.changeCents)})</>}
       </p>
+      <SpendingChart rows={rows} baseline={baseline} target={target} />
       <div className="table-scroll" tabIndex={0} aria-label="Spending comparison by category">
         <table>
           <thead><tr><th scope="col">Category</th><th scope="col">{formatMonth(baseline)}</th>

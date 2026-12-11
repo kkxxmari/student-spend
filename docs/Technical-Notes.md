@@ -15,6 +15,8 @@ I built Student Spend around a single spending-entry model. Each entry has a des
 
 The Express route checks that the two months are valid and different. It then uses a MongoDB aggregation pipeline to select expenses during those months and sum their amounts by month and category. Express fills in zero for categories with no matching expenses and subtracts the baseline total from the comparison total. React displays the category differences and highlights the largest absolute change.
 
+`SpendingChart` takes the same totals as the table. It finds the largest amount in either month and uses it as the full bar width. Each bar width is its amount divided by that maximum, multiplied by 100. This keeps both months and all categories on the same scale.
+
 ## Technology references
 
 - [React](https://react.dev/)
